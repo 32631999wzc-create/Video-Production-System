@@ -1,0 +1,8 @@
+{
+  "curr_asr_sentence_info": {"text": "看这里", "start": 0, "end": 600, "timestamp": [[0, 200], [200, 400], [400, 600]]},
+  "pre_ctx": [],
+  "nxt_ctx": [],
+  "asr_text": "看这里",
+  "history_rough_cut_jsons": [],
+  "user_request": ""
+}

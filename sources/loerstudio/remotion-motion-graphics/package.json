@@ -1,0 +1,8 @@
+{
+  "name": "remotion-motion-graphics",
+  "version": "1.0.0",
+  "description": "Free MIT-licensed motion graphics components for Remotion: kinetic captions, punch camera, explainers",
+  "license": "MIT",
+  "keywords": ["remotion", "video", "motion-graphics", "captions", "react", "animation"],
+  "peerDependencies": { "remotion": ">=4.0.0", "react": ">=18" }
+}

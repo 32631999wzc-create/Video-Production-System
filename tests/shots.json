@@ -1,0 +1,8 @@
+{
+  "user_request": "",
+  "clip_captions": [
+    {"clip_id": "clip_0001", "caption": "输入目的地", "duration": 2.4},
+    {"clip_id": "clip_0002", "caption": "显示路线列表", "duration": 3.2}
+  ],
+  "clip_number": 2
+}
