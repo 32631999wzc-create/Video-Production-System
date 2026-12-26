@@ -161,7 +161,7 @@
       "also": [
         "模板库"
       ],
-      "keywords": "",
+      "keywords": "视频封面 留白",
       "status": "read",
       "files": [
         "assets/JimLiu/baoyu-skills/skills/baoyu-cover-image/references/base-prompt.md"
@@ -281,7 +281,7 @@
       "also": [
         "UI/UX 设计库"
       ],
-      "keywords": "打字 输入 光标 产品演示 操作反馈 操作演示",
+      "keywords": "打字 输入 光标 产品演示 操作反馈 操作演示 打字效果 输入动画 键入 逐字",
       "status": "rendered",
       "files": [
         "assets/heygen-com/hyperframes/registry/components/typewriter/typewriter.html"
@@ -330,7 +330,7 @@
       "also": [
         "UI/UX 设计库"
       ],
-      "keywords": "",
+      "keywords": "操作演示 放大 跟随 鼠标 UI",
       "status": "rendered",
       "files": [
         "assets/heygen-com/hyperframes/registry/components/cursor-zoom-follow/cursor-zoom-follow.html"
@@ -346,7 +346,7 @@
       "also": [
         "UI/UX 设计库"
       ],
-      "keywords": "界面 局部放大 聚焦 引导",
+      "keywords": "界面 局部放大 聚焦 引导 屏幕 录屏 画面 局部聚焦",
       "status": "rendered",
       "files": [
         "assets/heygen-com/hyperframes/registry/components/ui-focus-zoom/ui-focus-zoom.html"
@@ -362,7 +362,7 @@
       "also": [
         "UI/UX 设计库"
       ],
-      "keywords": "",
+      "keywords": "操作演示 鼠标 光标 指针 点击",
       "status": "rendered",
       "files": [
         "assets/heygen-com/hyperframes/registry/components/agent-cursor/agent-cursor.html"
@@ -444,7 +444,7 @@
       "topic": "转场",
       "title": "torn-paper-rip 撕纸",
       "also": [],
-      "keywords": "手账 撕纸 转场",
+      "keywords": "手账 撕纸 转场 手帐 纸张",
       "status": "rendered",
       "files": [
         "assets/heygen-com/hyperframes/registry/components/torn-paper-rip/torn-paper-rip.html",
@@ -462,7 +462,7 @@
         "视觉案例库",
         "模板库"
       ],
-      "keywords": "手账 拼贴 撕纸 纸张",
+      "keywords": "手账 拼贴 撕纸 纸张 手帐 纹理",
       "status": "rendered",
       "files": [
         "assets/heygen-com/hyperframes/registry/components/paper-collage-reveal/paper-collage-reveal.html",
@@ -557,7 +557,7 @@
       "topic": "动作与界面反馈",
       "title": "Kenney · 界面点击",
       "also": [],
-      "keywords": "",
+      "keywords": "点击声 单击 按钮",
       "status": "decoded",
       "files": [
         "assets/Calinou/kenney-interface-sounds/addons/kenney_interface_sounds/click_001.wav"
@@ -597,7 +597,7 @@
       "topic": "动作与界面反馈",
       "title": "Sky_Motion · 数字打字声",
       "also": [],
-      "keywords": "",
+      "keywords": "打字 键盘 敲击",
       "status": "decoded",
       "files": [
         "assets/Barty-Bart/motion-graphics/skills/sound-effects/sfx/typing/fs-416777-digital-typing-wav.ogg"
@@ -617,7 +617,7 @@
       "topic": "空间与底噪",
       "title": "leonelmail · 卧室底噪",
       "also": [],
-      "keywords": "",
+      "keywords": "环境声 底噪 室内 补缝",
       "status": "decoded",
       "files": [
         "assets/Barty-Bart/motion-graphics/skills/sound-effects/sfx/ambience/fs-329569-roomtone-bedroom-yew.ogg"
@@ -677,7 +677,7 @@
       "also": [
         "审片与质量评估"
       ],
-      "keywords": "",
+      "keywords": "音频 QA 检测 峰值 响度",
       "status": "audio-test",
       "files": [
         "assets/salomonMuriel/media-production-skills/skills/sound-design/scripts/audio_qa.py"
@@ -693,7 +693,7 @@
       "also": [
         "背景音乐"
       ],
-      "keywords": "",
+      "keywords": "配乐 合成 程序化",
       "status": "audio-test",
       "files": [
         "assets/jdjf39/video-creator-skills/skills/cinetic/scripts/audio/score.py",
@@ -747,7 +747,7 @@
       "also": [
         "视觉包装与精剪策略"
       ],
-      "keywords": "",
+      "keywords": "节奏 停顿 剪辑速度",
       "status": "read",
       "files": [
         "assets/vidmoat/skills/skills/vidmoat/pacing/SKILL.source.md"
@@ -825,7 +825,7 @@
       "also": [
         "审片与质量评估"
       ],
-      "keywords": "混合分镜 占位 预览 审核",
+      "keywords": "混合分镜 占位 预览 审核 分镜预演 简易分镜 镜头替换",
       "status": "read",
       "files": [
         "assets/openartifactsai/open-artifacts/artifact-types/motion/reference/rough-cut.md"
@@ -863,7 +863,7 @@
       "also": [
         "粗剪策略"
       ],
-      "keywords": "A-roll 真人口播 B-roll",
+      "keywords": "A-roll 真人口播 B-roll 录屏 插入 补画面 Aroll Broll",
       "status": "read",
       "files": [
         "assets/ChatCut-Inc/agent-plugin/codex/skills/talking-head-guide/references/b-roll.md"
@@ -934,7 +934,7 @@
       "also": [
         "模板库"
       ],
-      "keywords": "",
+      "keywords": "断句 逐字稿 字幕 分词",
       "status": "read",
       "files": [
         "assets/yomage-ai/ai-video-director-skill/skill/ai-video-director/references/caption-semantic-pagination.md"
@@ -968,7 +968,7 @@
       "also": [
         "剪辑节奏与信息密度"
       ],
-      "keywords": "",
+      "keywords": "BGM 背景音乐",
       "status": "bound",
       "files": [
         "assets/FireRedTeam/FireRed-OpenStoryline/prompts/tasks/select_bgm/zh/system.md",
@@ -1007,7 +1007,7 @@
       "also": [
         "粗剪策略"
       ],
-      "keywords": "",
+      "keywords": "口播 口头禅 吞字 接缝 检查",
       "status": "read",
       "files": [
         "assets/yomage-ai/ai-video-director-skill/skill/ai-video-director/references/dialogue-join-audit.md",
@@ -1177,11 +1177,11 @@
       "also": [
         "UI/UX 设计库"
       ],
-      "keywords": "chart comparison",
+      "keywords": "chart comparison 热力图 矩阵 heatmap 图表选型",
       "files": [
         "assets/nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/data/charts.csv"
       ],
-      "usage": "用 `python scripts/library.py ui chart comparison` 查上游记录。检索结果中的实现片段与推荐参数需在目标画幅试用。",
+      "usage": "英文数据。用 `python scripts/library.py ui chart heatmap` 查热力图，或用 comparison 查对比图。中文“矩阵”可能无命中。",
       "status": "queried"
     },
     {
@@ -1215,6 +1215,38 @@
         "assets/yomage-ai/ai-video-director-skill/skill/ai-video-director/references/chatcut-handoff.md"
       ],
       "usage": "按上游说明确认已采用的口播、源素材和剪口对应关系。仅供交接参考，写工程需另核对当前宿主接口。"
+    },
+    {
+      "id": "manimgl-examples",
+      "category": "动效库",
+      "topic": "图形与数据动效",
+      "title": "ManimGL · 公式对应与坐标追踪示例",
+      "kind": "组件",
+      "also": [
+        "图形与信息可视化库"
+      ],
+      "keywords": "3b1b 3Blue1Brown Manim 代码动画 数学 图形变换 匹配 Vibe Motion",
+      "status": "reference",
+      "files": [],
+      "usage": "在配套 ManimGL 环境运行 `manimgl example_scenes.py TexTransformExample` 查看符号对应，或选 CoordinateSystemExample 看辅助线如何跟随点移动。仅核对源码，未装引擎或验证渲染。此处 MIT 仅指 manim 仓库，videos 场景另核。",
+      "source": [
+        {
+          "url": "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/example_scenes.py#L156-L226",
+          "license": "MIT"
+        },
+        {
+          "url": "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/example_scenes.py#L346-L424",
+          "license": "MIT"
+        },
+        {
+          "url": "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/README.md",
+          "license": "MIT"
+        },
+        {
+          "url": "https://github.com/3b1b/manim/blob/fafa083a4fb274bba9cabde0b6e2f50ba6da0622/LICENSE.md",
+          "license": "MIT"
+        }
+      ]
     }
   ]
 }

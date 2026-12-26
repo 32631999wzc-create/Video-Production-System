@@ -13,6 +13,7 @@
 ```sh
 python library.py find 口播 --limit 4
 python library.py find --kind 案例
+python library.py show bughunter-demo --brief
 python library.py show typewriter --brief
 python library.py ui color travel
 python library.py verify
@@ -24,4 +25,4 @@ python library.py verify
 
 [资源目录](.agents/skills/video-production/references/catalog.json) · [案例](.agents/skills/video-production/references/cases.json) · [工作台交接](.agents/skills/video-production/references/handoff.md) · [来源与许可](NOTICE.md)
 
-案例仅用于学习。外部链接、方法摘选和已运行的组件分开记录。商业作品或分发模板前请按使用方式核权。根目录 [MIT](LICENSE) 只适用于本项目自有部分。
+案例提供原作定位、可借鉴的动作、证据局限与关联资源。用 `show ID --brief` 看单条，完整 `show ID` 可查上游文件与随附许可。案例分析仅供学习，商业作品或分发模板前请按使用方式核权。根目录 [MIT](LICENSE) 只适用于本项目自有部分。

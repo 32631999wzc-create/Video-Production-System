@@ -32,7 +32,10 @@ def ui(domain, query, limit=1):
     script = BY_ID["ui-search"]["files"][0]
     check(hashlib.sha256((ROOT / script).read_bytes()).hexdigest() == load("upstream.lock")[script]["sha256"], script)
     search = runpy.run_path(str(ROOT / script))["search"]
-    return search(query, domain=domain, max_results=limit)
+    result = search(query, domain=domain, max_results=limit)
+    if result.get("count") == 0:
+        result["hint"] = "没有达到上游匹配条件，请尝试英文术语或具体产品类别。"
+    return result
 
 
 def find(words, status=None, kind=None):
@@ -42,7 +45,7 @@ def find(words, status=None, kind=None):
         if kind and kind.casefold() != item["kind"].casefold():
             continue
         fields = [item[k] for k in ("id", "category", "title", "topic", "keywords", "kind")]
-        names = [Path(f).name for f in item["files"]]
+        names = [Path(f).name for f in item["files"] if not f.endswith("/SKILL.source.md")]
         corpus = " ".join(fields + item["also"] + names + [CATEGORIES[item["category"]]]).casefold()
         if all(w.casefold() in corpus for w in words):
             yield item
@@ -134,7 +137,11 @@ def verify():
 
 def detail(item, brief=False):
     if brief:
-        return {k: v for k, v in item.items() if k not in {"keywords", "also", "category", "topic"}}
+        out = {k: v for k, v in item.items() if k not in {"keywords", "also", "category", "topic"}}
+        if item["files"]:
+            lock = load("upstream.lock")
+            out["licenses"] = list(dict.fromkeys(lock[f]["license"] for f in item["files"]))
+        return out
     lock = load("upstream.lock")
     return {**item, "upstream": {f: lock[f] for f in item["files"]}}
 
@@ -143,7 +150,7 @@ def main():
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="action", required=True)
     search = sub.add_parser("find")
-    search.add_argument("words", nargs="*")
+    search.add_argument("words", nargs="*", help="空格分隔，同时匹配。可用 --kind 案例 筛选复盘")
     search.add_argument("--status", choices=STATUS)
     search.add_argument("--kind")
     search.add_argument("--limit", type=int)

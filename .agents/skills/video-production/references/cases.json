@@ -1,1 +1,284 @@
-[]
+[
+  {
+    "id": "bughunter-demo",
+    "title": "NodeMori · BugHunter 的 69 秒介绍",
+    "category": "剪辑案例库",
+    "topic": "真人与产品证据",
+    "also": [
+      "视觉案例库",
+      "画面与素材选择策略"
+    ],
+    "keywords": "AI 工具 实操 真人 口播 录屏 A-roll B-roll 产品演示 证据 开场 分工 报告 AI工具 软件演示 讲解 亲测 产品实操 结果 运行速度",
+    "kind": "案例",
+    "status": "study",
+    "files": [],
+    "evidence": "制作方 FogLine 的逐段说明。00:00–00:05 动态字转出镜人提出反复测试的痛点。00:18–00:27 卡片解释分工与审批，00:28–00:36 切到运行录屏及报告，00:37–00:46 回到真人说明人工复核和重测。",
+    "usage": "讲工具替人做了哪一步时，先用图解分清职责，在承诺出现处给可检查的结果，回到真人讲仍需判断的环节。可把用户自己的报告字段作为补画面落点。",
+    "limit": "时间来自制作方对 69 秒版的说明。宣传片不能独立证明产品准确性。缺少本人结果时保留待补录位。",
+    "related": [
+      "chatcut-broll",
+      "evidence",
+      "rough-preview"
+    ],
+    "source": [
+      {
+        "url": "https://foglinevisuals.com/blog/nodemori-bughunter-launch-video-autonomous-ai-qa",
+        "license": "仅供分析，未获素材复用授权"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=-q6CHCVMArY",
+        "license": "仅供分析，未获素材复用授权"
+      }
+    ]
+  },
+  {
+    "id": "pm-screen-layout",
+    "title": "产品我不会 · 一个 AI Skill 跑通产品经理全流程（升级版）",
+    "category": "视觉案例库",
+    "topic": "屏幕与人像避让",
+    "also": [
+      "剪辑案例库",
+      "构图与布局库",
+      "UI/UX 设计库",
+      "画面与素材选择策略"
+    ],
+    "keywords": "AI 工具 实操 口播 屏幕 录屏 画中画 位置 遮挡 界面 双栏 字幕 原型 PRD AI工具 软件演示 人物 画中画避让 避免遮挡",
+    "kind": "案例",
+    "status": "study",
+    "files": [],
+    "evidence": "归档关键帧。约 01:46，深色需求总览配右下人像。约 04:05，交互流程图下方叠字幕，人像仍在右下。约 04:23 讲双栏预览时人像已在左下，后续关键帧可见右侧原型面板。",
+    "usage": "对照右侧展开前后的真实界面，先圈出按钮、字段、字幕区和人像。检查展开后的人像是否盖住关键信息，再决定是否换角或临时隐藏。",
+    "limit": "仅核对整理稿和关键帧，公开页本次未能播放。不能断定移动动机、转场方式或逐帧时间。截图里的模拟数据不作产品实测。",
+    "related": [
+      "evidence",
+      "ui-focus",
+      "semantic-pages"
+    ],
+    "source": [
+      {
+        "url": "https://www.douyin.com/video/7681688985520885007",
+        "license": "仅供分析，未获素材复用授权"
+      }
+    ]
+  },
+  {
+    "id": "ted-cut-action",
+    "title": "TED · 删去句间填充词的前后对照",
+    "category": "剪辑案例库",
+    "topic": "语气词与动作剪口",
+    "also": [
+      "粗剪策略",
+      "审片与质量评估"
+    ],
+    "keywords": "真人 口播 粗剪 语气词 口误 剪口 跳切 停顿 动作 呼吸 多机位 去口癖 口头禅 删除 嗯 剪辑",
+    "kind": "案例",
+    "status": "study",
+    "files": [],
+    "evidence": "TED 剪辑师 Kari Mulholland 的 Edit out mistakes 一节，示例 (5) 与 (6)。原段两句通过语气词相连，处理版删除语气词，同时利用动作换到另一机位。",
+    "usage": "先听连接处是否仍有自然气口，再比对动作方向和手势。单机位没有对应动作时，回听原停顿和试剪两版，保留更自然的一版。",
+    "limit": "两个示例用于对照，不能据此将所有犹豫、强调和语气词批量删除。没有字级时间时不指定帧级剪口。",
+    "related": [
+      "speech-cut",
+      "join-review",
+      "pacing"
+    ],
+    "source": [
+      {
+        "url": "https://www.ted.com/blog/10-tips-for-editing-video/",
+        "license": "仅供分析，未获素材复用授权"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=V04DdCe5VxI",
+        "license": "仅供分析，未获素材复用授权"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=WD0B-XEQq-k",
+        "license": "仅供分析，未获素材复用授权"
+      }
+    ]
+  },
+  {
+    "id": "ted-reaction",
+    "title": "TED · 同一段访谈的三种观看视角",
+    "category": "剪辑案例库",
+    "topic": "提问与反应",
+    "also": [
+      "镜头语言与分镜设计",
+      "剪辑节奏与信息密度"
+    ],
+    "keywords": "采访 访谈 反应 镜头 声画分离 倾听 多机位 J-cut L-cut",
+    "kind": "案例",
+    "status": "study",
+    "files": [],
+    "evidence": "Kari Mulholland 的采访示例 (7)–(9)。同一段提问依次展示单机位、跟随发言切换和提问声中插入听者画面。第三版让观众提前看到受访者反应。",
+    "usage": "当听者反应本身承载信息时，让提问声继续，提前露出同一时刻的反应。独白场景可类比为讲述继续时提前给结果画面。",
+    "limit": "仅为教学对照。不能将异时反应拼成当场反应，也不能推断完整演讲的最终剪法。",
+    "related": [
+      "split-edit",
+      "pacing"
+    ],
+    "source": [
+      {
+        "url": "https://www.ted.com/blog/10-tips-for-editing-video/",
+        "license": "仅供分析，未获素材复用授权"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2SgIKqMRu7Y",
+        "license": "仅供分析，未获素材复用授权"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=N52-9vrPtYo",
+        "license": "仅供分析，未获素材复用授权"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YEUInD_xCT8",
+        "license": "仅供分析，未获素材复用授权"
+      }
+    ]
+  },
+  {
+    "id": "vox-map",
+    "title": "Vox Atlas · 用地图解释厂区与资金流",
+    "category": "视觉案例库",
+    "topic": "全局定位与局部引导",
+    "also": [
+      "剪辑案例库",
+      "图形与信息可视化库",
+      "动效库"
+    ],
+    "keywords": "知识讲解 地图 路线 旅行 航线 全景 放大 局部 视线引导 箭头 信息图 Vibe Motion 地图动画 镜头推近 局部放大 聚焦",
+    "kind": "案例",
+    "status": "study",
+    "files": [],
+    "evidence": "制片人 Sam Ellis 在 Google News Initiative 案例第 2–3 页说明，巴西总图进入 Comperj 厂区后，用缓慢环绕和线箭头定位设施。加油站段在三维图上解释资金路径。原文回看入口为 01:32 与 02:03。",
+    "usage": "旅行路线或产品导航可先交代全局，再进入与当前句相关的局部，最后用标注解释对象间的关系。提前核实地图和路线来源。",
+    "limit": "两个时间是回看起点，未测镜头时长。三维画面不是现场实拍。地图、地理影像与成片授权另核。关联项仅用于原理迁移。",
+    "related": [
+      "diagram",
+      "ui-focus",
+      "evidence"
+    ],
+    "source": [
+      {
+        "url": "https://storage.googleapis.com/media-newsinitiative/documents/vox.pdf#page=2",
+        "license": "仅供分析，未获素材复用授权"
+      },
+      {
+        "url": "https://youtu.be/uMXumMJZYYI?t=92",
+        "license": "仅供分析，未获素材复用授权"
+      },
+      {
+        "url": "https://youtu.be/uMXumMJZYYI?t=123",
+        "license": "仅供分析，未获素材复用授权"
+      }
+    ]
+  },
+  {
+    "id": "attention-weights",
+    "title": "3Blue1Brown · Attention in transformers, step-by-step",
+    "category": "视觉案例库",
+    "topic": "从文字指向数据",
+    "also": [
+      "图形与信息可视化库",
+      "动效库"
+    ],
+    "keywords": "Vibe Motion 代码动画 AI 知识讲解 注意力 矩阵 表格 高亮 引导 权重 颜色 3b1b Manim ManimGL 动态矩阵 表格动画 attention",
+    "kind": "案例",
+    "status": "study",
+    "files": [],
+    "evidence": "课程中以形容词和名词的联系解释注意力。AttentionPatterns 取两个词框的副本，错开时间移到相应的权重格，再把注意力转向同一列其他格。",
+    "usage": "当讲解某个字词如何影响计算时，先建立文字与格子的对应，再转移强调。对照讲稿核查每个高亮格的列与行，避免装饰动画指错值。",
+    "limit": "课程与源文件相互参照，未复现原片。示例权重用于讲解。仓库代码采用 CC BY-NC-SA 4.0，不能套用 Manim 引擎许可。",
+    "related": [
+      "diagram",
+      "svg-theme",
+      "chart-types",
+      "manimgl-examples"
+    ],
+    "source": [
+      {
+        "url": "https://www.3blue1brown.com/lessons/attention",
+        "license": "仅供分析，未获素材复用授权"
+      },
+      {
+        "url": "https://github.com/3b1b/videos/blob/c2ecb90a4a5c1138b9483de3b5153dab96b47d41/_2024/transformers/attention.py#L1118-L1137",
+        "license": "代码 CC BY-NC-SA 4.0，仅研究"
+      },
+      {
+        "url": "https://github.com/3b1b/videos/blob/c2ecb90a4a5c1138b9483de3b5153dab96b47d41/LICENSE.txt",
+        "license": "代码 CC BY-NC-SA 4.0，仅研究"
+      }
+    ]
+  },
+  {
+    "id": "ring-to-strip",
+    "title": "3Blue1Brown · The Essence of Calculus",
+    "category": "视觉案例库",
+    "topic": "保持图形对应",
+    "also": [
+      "图形与信息可视化库",
+      "动效库"
+    ],
+    "keywords": "Vibe Motion 代码动画 知识讲解 变形 图形 连续性 几何 近似 拆解 3b1b Manim ManimGL 图形变换 微积分",
+    "kind": "案例",
+    "status": "study",
+    "files": [],
+    "evidence": "课程 Unraveling rings 段与 ApproximateOneRing 场景。先把圆分成圈并隔离一圈，展开后再讨论用矩形近似。展开函数把原圈与展开形状对应起来。",
+    "usage": "解释结构替换时，追踪同一对象如何变化，单独交代从真实形状切换到简化表达的那一步。可借鉴到对象与流程图节点的映射。",
+    "limit": "原课强调展开形状与矩形有误差。未运行老版引擎。只提炼表达方式，代码 CC BY-NC-SA 4.0 未引入。",
+    "related": [
+      "diagram",
+      "svg-theme",
+      "rough-preview",
+      "manimgl-examples"
+    ],
+    "source": [
+      {
+        "url": "https://www.3blue1brown.com/lessons/essence-of-calculus",
+        "license": "仅供分析，未获素材复用授权"
+      },
+      {
+        "url": "https://github.com/3b1b/videos/blob/c2ecb90a4a5c1138b9483de3b5153dab96b47d41/_2017/eoc/chapter1.py#L699-L724",
+        "license": "代码 CC BY-NC-SA 4.0，仅研究"
+      },
+      {
+        "url": "https://github.com/3b1b/videos/blob/c2ecb90a4a5c1138b9483de3b5153dab96b47d41/_2017/eoc/chapter1.py#L202-L240",
+        "license": "代码 CC BY-NC-SA 4.0，仅研究"
+      },
+      {
+        "url": "https://github.com/3b1b/videos/blob/c2ecb90a4a5c1138b9483de3b5153dab96b47d41/LICENSE.txt",
+        "license": "代码 CC BY-NC-SA 4.0，仅研究"
+      }
+    ]
+  },
+  {
+    "id": "paper-foley",
+    "title": "Fire of Love · 纸张拟音如何配合动画",
+    "category": "剪辑案例库",
+    "topic": "材质与声音",
+    "also": [
+      "声音设计策略",
+      "视觉案例库",
+      "音效"
+    ],
+    "keywords": "手账 纸张 拼贴 撕纸 音效 纸片 滑动 拟音 声音 质感 Vibe Motion 声音设计 拟音师 纸材质 手帐 音效设计",
+    "kind": "案例",
+    "status": "study",
+    "files": [],
+    "evidence": "声音设计师 Patrice LeBlanc 在拟音访谈中说明，动画部分只用纸来录动作。纸面滑动对应云和浪的移动，折揉纸团对应爆发感。探险档案影像缺同期声。",
+    "usage": "手账镜头若需要声音，先试听一处与纸张动作同质的自录或已授权声音。和静音版对照，判断它能否提示动作且不盖过口播。",
+    "limit": "访谈提供制作方法，没有提供可分发音源。举例不说明每次转场都应加声。关联动效不含访谈中的录音。",
+    "related": [
+      "sfx-direction",
+      "paper-collage",
+      "paper-rip",
+      "ducking"
+    ],
+    "source": [
+      {
+        "url": "https://www.asoundeffect.com/fire-of-love-documentary-sound/",
+        "license": "仅供分析，未获素材复用授权"
+      }
+    ]
+  }
+]
